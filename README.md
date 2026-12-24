@@ -1,6 +1,6 @@
-## 👋 I'm Eya Babi | Data Analytics & Supply Chain Portfolio
+## I'm Eya Babi | Data Analytics & Supply Chain Portfolio
 **Digital Marketing & Data Analyst | Focused on Supply Chain Analytics & Inventory Management.**<br><br>
-Welcome to my GitHub profile! I prioritize practical **Data Analysis** alongside my background in **Digital Marketing**, with a growing focus on **Supply Chain & Inventory Management** to turn raw data into actionable business insights.
+Welcome to my GitHub profile! 👋 I prioritize practical **Data Analysis** alongside my background in **Digital Marketing**, with a growing focus on **Supply Chain & Inventory Management** to turn raw data into actionable business insights.
 
 ---
 
