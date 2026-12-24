@@ -31,4 +31,3 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
 ---
 
 👉 **[View All Verified Certifications & PDFs](https://github.com/Eeyaabb/Certificates)**
-'''[cite: 9]
