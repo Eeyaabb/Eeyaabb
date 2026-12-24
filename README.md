@@ -10,7 +10,7 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
  --- 
 
 ### 📁 Bachelor Degree
-👉 **[Download / View My CV (PDF)](https://github.com/Eeyaabb/Eeyaabb/blob/main/baccalaureat.pdf)**
+👉 **[Download / View My CV (PDF)](https://github.com/Eeyaabb/Eeyaabb/blob/main/Bachelor's%20Degree%20-%20Management%20and%20Economics.pdf)**
 
  ---
 
