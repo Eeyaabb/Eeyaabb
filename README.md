@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Eya Babi
-**Digital Marketing specialist & Data Analyst.**
+**Digital Marketing & Data Analyst Specialist | Focused on Supply Chain Analyst & Inventory Management.**
 Welcome to my GitHub profile! I combine my background in Digital Marketing with practical Data Analysis skills to turn raw data into actionable business insights.
 
 ---
@@ -19,14 +19,14 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
  ### 🛠️ Technical Skills & Tools
  * **Data Analysis & Visualization:** Microsoft Excel, Power BI, Tableau
  * **Database & Querying:** SQL (MYSQL)
- * **Digital Marketing:** Meta Business suite, Brevo, Odoo, canva, Figma
- * **Operations & Inventory:** Physical Inventory ("Inventaire Physique"), Data organization & Discrepancy ('Ecart') Tracking
+ * **Digital Marketing:** Meta Business Suite, Brevo, Odoo, Canva, Figma
+ * **Operations & Inventory:** Physical Inventory (Inventaire Physique), Data Organization & Discrepancy (Ecart) Tracking
 
 ---
 
 ### 🏆 Certifications & Virtual Experience
-* **Virtual Job Simulation (The Forage):** Deloitte Data Analytics, Excel Skills, Merchandising
-* **Data Analytics Tracks (Satr Platform):** SQL 101 & SQL 102, Power Bi (101-103), Tableau, Intro to Data Analysis
+* **Virtual Job Simulations (The Forage):** Deloitte Data Analytics, Excel Skills, Merchandising
+* **Data Analytics Tracks (Satr Platform):** SQL 101 & SQL 102, Power BI (101-103), Tableau, Intro to Data Analysis
 * **Data Analytics & Excel (Edraak Platform):** Digital Data Analytics (Part 1), Excel
 ---
 
