@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Eya Babi
-**Digital Marketing specialist & Aspiring Data Analyst**
+**Digital Marketing specialist & Data Analyst.**
 Welcome to my GitHub profile! I combine my background in Digital Marketing with practical Data Analysis skills to turn raw data into actionable business insights.
 
 ---
@@ -9,24 +9,26 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
 
  --- 
 
-### 📁 Bachelor's Degree
+### 📁 Bachelor's Degree / 🎓 Licence Diploma
 👉 **[Download / View My Bachelor's Degree (PDF)](https://github.com/Eeyaabb/Eeyaabb/blob/main/Bachelor's%20Degree%20-%20Management%20and%20Economics.pdf)**
 
- ---
-
-### 🎓 Licence Diploma
 👉 **[Download / View My Licence Diploma (PDF)](https://github.com/Eeyaabb/Eeyaabb/blob/main/Licence%20Diploma%20-%20Digital%20Marketing.pdf)**
 
  ---
 
- ### 🛠️ Technical Skilss & Tools
+ ### 🛠️ Technical Skills & Tools
  * **Data Analysis & Visualization:** Microsoft Excel, Power BI, Tableau
- * **Database & Programming:** SQL (MYSQL)
+ * **Database & Querying:** SQL (MYSQL)
  * **Digital Marketing:** Meta Business suite, Brevo, Odoo, canva, Figma
+ * **Operations & Inventory:** Physical Inventory ('Inventaire Physique'), Data organization & Discrepancy ('Ecart') Tracking
 
 ---
 
-### 🏆 Certifications & Visual Experience
-* **Data Analytics Job Simulations** - The Forage
-* **SQL 101 & SQL 102** - Sator Platform
-* **Digital Data Analytics** - Edraak platform
+### 🏆 Certifications & Virtual Experience
+* **Virtual Job Simulation (The Forage):** Deloitte Data Analytics, Excel Skills, Merchandising
+* **Data Analytics Tracks (Satr Platform):** SQL 101 & SQL 102, Power Bi (101-103), Tableau, Intro to Data Analysis
+* **Data Analytics & Excel (Edraak Platform):** Digital Data Analytics (Part 1), Excel
+---
+
+👉 **[View All Verified Certifications & PDFs](https://github.com/Eeyaabb/Certificates)**
+'''[cite: 9]
