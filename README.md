@@ -1,5 +1,5 @@
 ## Hi there 👋 I'm Eya Babi
-**Digital Marketing & Data Analyst Specialist | Focused on Supply Chain Analyst & Inventory Management.**
+**Digital Marketing & Data Analyst Specialist | Focused on Supply Chain Analyst & Inventory Management.**<br>
 Welcome to my GitHub profile! I combine my background in Digital Marketing with practical Data Analysis skills to turn raw data into actionable business insights.
 
 ---
