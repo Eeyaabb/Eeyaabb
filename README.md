@@ -14,6 +14,11 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
 
  ---
 
+## 🎓 Licence Diploma
+👉 **[Download / View My Licence Diploma (PDF)](https://github.com/Eeyaabb/Eeyaabb/blob/main/Licence%20Diploma%20-%20Digital%20Marketing.pdf)
+
+ ---
+
  ### 🛠️ Technical Skilss & Tools
  * **Data Analysis & Visualization:** Microsoft Excel, Power BI, Tableau
  * **Database & Programming:** SQL (MYSQL)
