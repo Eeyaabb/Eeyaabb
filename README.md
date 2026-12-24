@@ -20,7 +20,7 @@ Welcome to my GitHub profile! I combine my background in Digital Marketing with 
  * **Data Analysis & Visualization:** Microsoft Excel, Power BI, Tableau
  * **Database & Querying:** SQL (MYSQL)
  * **Digital Marketing:** Meta Business suite, Brevo, Odoo, canva, Figma
- * **Operations & Inventory:** Physical Inventory ('Inventaire Physique'), Data organization & Discrepancy ('Ecart') Tracking
+ * **Operations & Inventory:** Physical Inventory ("Inventaire Physique"), Data organization & Discrepancy ('Ecart') Tracking
 
 ---
 
